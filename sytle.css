@@ -1,0 +1,179 @@
+.container {
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+* {
+    margin: o;
+    padding: 0;
+    box-sizing: border-box
+}
+
+a {
+    text-decoration: none;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    padding-left: 10px;
+
+
+
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+header {
+
+    background-color: rgba(0, 208, 255, 0.233);
+}
+
+.musi {
+    gap: 30px;
+
+}
+
+.ano {
+    background-color: aliceblue;
+    width: 100px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 50px;
+}
+
+.has {}
+
+
+
+
+
+
+.anor {}
+
+.music {
+    background-color: rgba(0, 208, 255, 0.233);
+
+
+
+}
+
+.sod {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding-bottom: 40px;
+}
+
+.va {
+    margin-top: 70px;
+
+}
+
+.anora {
+    background-color: yellow;
+    border-radius: 50px;
+    width: 150px;
+}
+
+.yus {
+    color: rgb(81, 0, 255);
+
+}
+
+
+
+
+.gul {
+    background-color: rgba(0, 208, 255, 0.233);
+    width: 400px;
+    padding-top: 50px;
+
+    padding-bottom: 50px;
+    padding-left: 100px;
+    display: inline-block;
+}
+
+
+
+
+.sh1 {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    display: inline-block;
+}
+
+.g1 {
+    display: inline-block;
+
+
+}
+
+.sa {
+    background-color: rgba(0, 208, 255, 0.233);
+    width: 350px;
+    padding-left: 100px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: inline-block;
+}
+
+.re {
+    text-align: center;
+
+}
+
+.ha {
+    display: inline-block;
+    width: auto;
+
+}
+
+.bob {
+    display: inline-block;
+
+
+}
+
+.hu {
+    display: inline-block;
+}
+
+.da {
+    display: inline-block;
+}
+
+.ga {
+
+    background-color: white;
+}
+
+.container2 {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+}
+
+.text {
+    margin-right: 400px;
+    display: inline-block;
+}
+
+.bear-image {
+    width: 300px;
+    height: auto;
+}
+
+.cer {
+
+    display: inline-block;
+}
